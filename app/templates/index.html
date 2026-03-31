@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback</title>
+</head>
+<body>
+
+<h1>Student Feedback</h1>
+
+<form method="POST">
+    Name: <input type="text" name="name"><br><br>
+    Feedback: <input type="text" name="message"><br><br>
+    <button type="submit">Submit</button>
+</form>
+
+<h2>Feedback List</h2>
+
+{% for f in feedback %}
+<p><b>{{f[0]}}</b>: {{f[1]}}</p>
+{% endfor %}
+
+</body>
+</html>
